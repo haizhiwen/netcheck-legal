@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NetCheck - 隐私政策与用户协议</title>
+<style>
+  :root {
+    --primary: #3b6ef5;
+    --primary-dark: #2854cc;
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --text: #1d2433;
+    --muted: #64708a;
+    --border: #e3e8f2;
+    --shadow: 0 8px 30px rgba(31, 54, 111, 0.08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    background: linear-gradient(135deg, #4a7dff 0%, #2d55d6 100%);
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 8px; font-size: 30px; letter-spacing: .5px; }
+  header p { margin: 0; opacity: .88; font-size: 15px; }
+  .app-badge {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 6px 16px;
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 999px;
+    font-size: 13px;
+    opacity: .95;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 18px 60px; }
+  .tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: -24px 0 24px;
+    position: relative;
+    z-index: 2;
+  }
+  .tab {
+    border: 0;
+    background: var(--card);
+    color: var(--muted);
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: all .2s ease;
+  }
+  .tab:hover { color: var(--primary); transform: translateY(-1px); }
+  .tab.active { background: var(--primary); color: #fff; }
+  .lang-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 18px;
+  }
+  .panel { display: none; }
+  .panel.active { display: block; animation: fade .25s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 34px 38px;
+    margin-bottom: 24px;
+  }
+  .card h2 { margin-top: 0; font-size: 22px; }
+  .card h3 {
+    font-size: 16px;
+    margin: 28px 0 8px;
+    color: var(--primary-dark);
+    padding-left: 12px;
+    border-left: 3px solid var(--primary);
+  }
+  .card p, .card li { font-size: 15px; color: #39435a; }
+  .card ul { padding-left: 22px; }
+  .meta { color: var(--muted); font-size: 14px; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 8px; }
+  .highlight {
+    background: #eef3ff;
+    border: 1px solid #d7e2ff;
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 14px;
+    color: #2c4a94;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 20px; }
+  @media (max-width: 600px) {
+    .card { padding: 24px 20px; }
+    header h1 { font-size: 24px; }
+    .tab { padding: 10px 14px; font-size: 13px; }
+  }
+  @media print {
+    body { background: #fff; }
+    header { background: #3b6ef5 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .tabs, .lang-note { display: none !important; }
+    .panel { display: block !important; page-break-after: always; }
+    .card { box-shadow: none; border: 0; padding: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>NetCheck</h1>
+  <p>隐私政策与用户协议 / Privacy Policy &amp; Terms of Service</p>
+  <span class="app-badge">网络测速器 · 网络诊断工具</span>
+</header>
+
+<div class="wrap">
+  <div class="tabs">
+    <button class="tab" data-target="zh-privacy">隐私政策（中文）</button>
+    <button class="tab active" data-target="en-privacy">Privacy (EN)</button>
+    <button class="tab" data-target="zh-terms">用户协议（中文）</button>
+    <button class="tab" data-target="en-terms">Terms (EN)</button>
+  </div>
+  <p class="lang-note">This page opens in English by default. Use the tabs above to switch between Chinese and English versions of the Privacy Policy and Terms of Service. 本页面默认显示英文版本，点击上方标签可切换中英文隐私政策与用户协议。</p>
+
+  <!-- ============ 中文隐私政策 ============ -->
+  <section class="panel" id="zh-privacy">
+    <div class="card">
+      <h2>隐私政策</h2>
+      <p class="meta">生效日期：2026 年 12 月 3 日　|　更新日期：2026 年 12 月 3 日</p>
+      <p>NetCheck（以下简称“本应用”）是一款纯客户端的网络诊断工具。我们高度重视您的隐私。本政策说明本应用如何处理信息，以及您拥有的选择。</p>
+      <div class="highlight">核心承诺：本应用无需账号、无后端服务器、不收集个人信息、不进行追踪、不投放广告，所有检测数据仅保存在您的设备本地。</div>
+
+      <h3>一、我们收集的信息</h3>
+      <p>本应用不收集任何个人身份信息或设备标识信息。具体而言：</p>
+      <ul>
+        <li>无需注册或登录，不收集姓名、邮箱、电话号码等个人信息；</li>
+        <li>不收集位置信息、通讯录、相册、相机、麦克风等内容；</li>
+        <li>不集成任何第三方分析、广告归因或行为追踪 SDK；</li>
+        <li>不进行跨应用或跨网站追踪，不将信息用于广告投放。</li>
+      </ul>
+
+      <h3>二、本地存储的数据</h3>
+      <p>为提供功能，本应用仅在您的设备本地保存以下内容：</p>
+      <ul>
+        <li><strong>检测设置</strong>：Ping 目标地址、发包数量、发包间隔、测速资源地址、启动自动检测开关，保存于系统偏好存储（UserDefaults）；</li>
+        <li><strong>检测历史</strong>：最近 100 条检测结果，保存于系统偏好存储；</li>
+        <li><strong>报告文件</strong>：仅在您主动选择“保存到本地”时，报告才会写入应用的文稿目录。</li>
+      </ul>
+      <p>上述数据不会离开您的设备。您可以在“设置”中清除历史记录，或通过卸载应用删除全部本地数据。</p>
+
+      <h3>三、网络访问与第三方服务</h3>
+      <ul>
+        <li><strong>测速</strong>：默认向 Cloudflare 公开的测速端点（speed.cloudflare.com）发送标准网络请求以测量下载与上传速率，请求中不包含您的个人信息。您可在设置中自定义测速地址；</li>
+        <li><strong>Ping 与 DNS 检测</strong>：向您指定的目标地址发送 ICMP 报文，或使用系统解析服务查询您指定的域名；</li>
+        <li><strong>端口连通性检测</strong>：仅对 53、80、443、5223 四个固定诊断端口发起连接，不支持自定义端口或端口范围扫描；</li>
+        <li><strong>网络环境检测</strong>：读取系统网络配置与网络接口状态，用于呈现当前网络链路特征，相关信息仅在本地显示，不会上传。</li>
+      </ul>
+      <p>以上网络连接均为完成您主动触发的诊断所必需，不会上传本地保存的历史记录或报告。</p>
+
+      <h3>四、权限说明</h3>
+      <p>本应用仅使用网络访问权限。不使用定位、通讯录、相册、相机、麦克风、蓝牙等权限。</p>
+
+      <h3>五、数据安全</h3>
+      <p>所有诊断均在设备本地完成，本应用没有后端服务器，不会将您的检测数据上传或共享给任何第三方。</p>
+
+      <h3>六、儿童隐私</h3>
+      <p>本应用面向一般用户，不会明知地收集 13 岁以下儿童的任何信息。</p>
+
+      <h3>七、第三方服务</h3>
+      <p>如果您在设置中自定义测速资源地址，该地址的运营方可能适用其自身的隐私政策，建议您自行了解。除测速端点外，本应用不接入其他第三方服务。</p>
+
+      <h3>八、政策更新</h3>
+      <p>我们可能适时更新本政策。更新后将在应用内或本页面公布新的生效日期，重大变更会通过应用内提示告知。</p>
+
+      <h3>九、联系我们</h3>
+      <p>如对本隐私政策有任何疑问或建议，请联系：<strong>qlyqguoji.service@gmail.com</strong> 或 <strong>+852 57630643</strong>。</p>
+    </div>
+  </section>
+
+  <!-- ============ 英文隐私政策 ============ -->
+  <section class="panel active" id="en-privacy">
+    <div class="card">
+      <h2>Privacy Policy</h2>
+      <p class="meta">Effective Date: December 3, 2026　|　Last Updated: December 3, 2026</p>
+      <p>NetCheck (the "App") is a client-side network diagnostics utility. We take your privacy seriously. This policy explains how the App handles information and the choices available to you.</p>
+      <div class="highlight">Our commitment: no account, no backend server, no collection of personal information, no tracking, no advertising. All diagnostic data stays on your device.</div>
+
+      <h3>1. Information We Collect</h3>
+      <p>The App does not collect any personal identity or device identifier information. Specifically:</p>
+      <ul>
+        <li>No registration or login is required; we do not collect names, email addresses, or phone numbers;</li>
+        <li>We do not collect location, contacts, photos, camera, or microphone data;</li>
+        <li>No third-party analytics, ad attribution, or behavior-tracking SDKs are integrated;</li>
+        <li>We do not engage in cross-app or cross-site tracking, nor use information for advertising.</li>
+      </ul>
+
+      <h3>2. Data Stored Locally</h3>
+      <p>To provide functionality, the App stores the following only on your device:</p>
+      <ul>
+        <li><strong>Settings</strong>: ping target, packet count and interval, speed test URL, and auto-test on launch, stored in UserDefaults;</li>
+        <li><strong>Test history</strong>: the most recent 100 results, stored in UserDefaults;</li>
+        <li><strong>Report files</strong>: written to the App's Documents directory only when you explicitly choose "Save Locally".</li>
+      </ul>
+      <p>None of this data leaves your device. You can clear history in Settings or delete all local data by uninstalling the App.</p>
+
+      <h3>3. Network Access &amp; Third-Party Services</h3>
+      <ul>
+        <li><strong>Speed test</strong>: standard requests are sent to Cloudflare's public speed test endpoint (speed.cloudflare.com) to measure download and upload speed. No personal information is included. You may configure a custom test URL in Settings;</li>
+        <li><strong>Ping &amp; DNS</strong>: ICMP packets are sent to the host you specify, or your specified domain is resolved using the system resolver;</li>
+        <li><strong>Port connectivity</strong>: connections are made only to four fixed diagnostic ports (53, 80, 443, 5223). Custom ports or port ranges are not supported;</li>
+        <li><strong>Network environment detection</strong>: system network configuration and interface status are read to present current network path characteristics. This information is displayed locally only and is never uploaded.</li>
+      </ul>
+      <p>These connections are required only to complete diagnostics you initiate. Locally stored history and reports are never uploaded.</p>
+
+      <h3>4. Permissions</h3>
+      <p>The App uses only network access. It does not use location, contacts, photos, camera, microphone, or Bluetooth.</p>
+
+      <h3>5. Data Security</h3>
+      <p>All diagnostics are performed on-device. The App has no backend server and never uploads or shares your test data with third parties.</p>
+
+      <h3>6. Children's Privacy</h3>
+      <p>The App is intended for general audiences and does not knowingly collect information from children under 13.</p>
+
+      <h3>7. Third-Party Services</h3>
+      <p>If you configure a custom speed test URL in Settings, the operator of that endpoint may apply its own privacy policy. Aside from the speed test endpoint, the App does not integrate other third-party services.</p>
+
+      <h3>8. Changes to This Policy</h3>
+      <p>We may update this policy from time to time. The new effective date will be posted here or in the App, and material changes will be notified within the App.</p>
+
+      <h3>9. Contact Us</h3>
+      <p>For questions or suggestions about this policy, please contact: <strong>qlyqguoji.service@gmail.com</strong> or <strong>+852 57630643</strong>.</p>
+    </div>
+  </section>
+
+  <!-- ============ 中文用户协议 ============ -->
+  <section class="panel" id="zh-terms">
+    <div class="card">
+      <h2>用户协议</h2>
+      <p class="meta">生效日期：2026 年 12 月 3 日　|　更新日期：2026 年 12 月 3 日</p>
+      <p>欢迎使用 NetCheck（以下简称“本应用”）。请在下载、安装或使用本应用前仔细阅读本协议。一旦您使用本应用，即视为您已阅读并同意遵守本协议的全部条款。</p>
+
+      <h3>一、服务说明</h3>
+      <p>本应用提供网络质量诊断功能，包括连通性 Ping、下载与上传测速、DNS 解析检测、固定端口连通性检测、网络详情查看、网络环境检测、弱网诊断建议、检测历史与报告生成。所有功能均在您的设备本地运行。</p>
+
+      <h3>二、使用规范</h3>
+      <p>您承诺合法、合规地使用本应用，并不得：</p>
+      <ul>
+        <li>将本应用用于任何未经授权的网络探测、入侵、干扰或攻击他人网络与设备的行为；</li>
+        <li>利用本应用从事违反适用法律法规或侵害他人合法权益的活动；</li>
+        <li>试图反编译、篡改、破解本应用或绕过其使用限制。</li>
+      </ul>
+      <p>本应用的端口检测仅面向 53、80、443、5223 四个固定诊断端口，不支持任意端口或端口范围扫描。</p>
+
+      <h3>三、知识产权</h3>
+      <p>本应用及其界面设计、图标、文案、软件代码等知识产权归 Curvature Engine International Limited（以下简称"开发者"）所有。您仅获得个人、非商业、不可转让的使用许可，不得复制、分发或用于商业用途。</p>
+
+      <h3>四、免责声明</h3>
+      <ul>
+        <li>检测结果受设备、运营商、服务器负载、网络环境等多种因素影响，仅供参考，不构成对网络质量的保证；</li>
+        <li>弱网优化建议为一般性技术参考，实际效果取决于您的具体网络与应用环境；</li>
+        <li>网络环境复杂，部分检测（如 ICMP 或特定端口）在受限网络下可能显示超时或不可用，这属于正常现象。</li>
+      </ul>
+
+      <h3>五、责任限制</h3>
+      <p>在法律允许的最大范围内，Curvature Engine International Limited 对因使用本应用产生的任何间接、附带或后果性损失不承担责任。本应用按“现状”提供，不附带任何明示或默示的担保。</p>
+
+      <h3>六、第三方服务</h3>
+      <p>测速功能默认使用 Cloudflare 公开测速端点。若您自定义测速地址，由此产生的结果与风险由您自行承担，并受该服务提供方条款约束。</p>
+
+      <h3>七、协议变更</h3>
+      <p>我们可能适时修订本协议。修订后的条款将在应用内或本页面公布，继续使用本应用即视为您接受更新后的协议。</p>
+
+      <h3>八、适用法律</h3>
+      <p>本协议的解释与争议解决适用 Curvature Engine International Limited 所在地的法律。若您与本开发者就本协议产生争议，应首先友好协商解决。</p>
+
+      <h3>九、联系我们</h3>
+      <p>如对本协议有任何疑问，请联系：<strong>qlyqguoji.service@gmail.com</strong> 或 <strong>+852 57630643</strong>。</p>
+    </div>
+  </section>
+
+  <!-- ============ 英文用户协议 ============ -->
+  <section class="panel" id="en-terms">
+    <div class="card">
+      <h2>Terms of Service</h2>
+      <p class="meta">Effective Date: December 3, 2026　|　Last Updated: December 3, 2026</p>
+      <p>Welcome to NetCheck (the "App"). Please read these Terms carefully before downloading, installing, or using the App. By using the App, you agree to be bound by all terms below.</p>
+
+      <h3>1. Service Description</h3>
+      <p>The App provides network diagnostics including connectivity ping, download/upload speed tests, DNS resolution checks, fixed-port connectivity checks, network details, network environment detection, weak-network suggestions, test history, and report generation. All features run locally on your device.</p>
+
+      <h3>2. Acceptable Use</h3>
+      <p>You agree to use the App lawfully and not to:</p>
+      <ul>
+        <li>use the App for unauthorized network probing, intrusion, disruption, or attacks on others' networks or devices;</li>
+        <li>use the App for any activity that violates applicable law or infringes others' rights;</li>
+        <li>reverse engineer, modify, crack, or circumvent usage restrictions of the App.</li>
+      </ul>
+      <p>Port connectivity checks are limited to four fixed diagnostic ports (53, 80, 443, 5223). Arbitrary ports or port ranges are not supported.</p>
+
+      <h3>3. Intellectual Property</h3>
+      <p>The App, including its interface design, icons, text, and software code, is owned by Curvature Engine International Limited ("the developer"). You receive a personal, non-commercial, non-transferable license to use it. You may not copy, distribute, or use it for commercial purposes.</p>
+
+      <h3>4. Disclaimer</h3>
+      <ul>
+        <li>Results depend on your device, carrier, server load, and network conditions, and are provided for reference only, not as a guarantee of network quality;</li>
+        <li>Weak-network suggestions are general technical guidance; actual results depend on your specific network and application environment;</li>
+        <li>Under restricted networks, some tests (such as ICMP or certain ports) may time out or be unavailable, which is expected behavior.</li>
+      </ul>
+
+      <h3>5. Limitation of Liability</h3>
+      <p>To the maximum extent permitted by law, Curvature Engine International Limited is not liable for indirect, incidental, or consequential damages arising from use of the App. The App is provided "as is" without warranties of any kind.</p>
+
+      <h3>6. Third-Party Services</h3>
+      <p>The speed test uses Cloudflare's public endpoint by default. If you configure a custom test URL, the results and risks are your responsibility and subject to that provider's terms.</p>
+
+      <h3>7. Changes to These Terms</h3>
+      <p>We may revise these Terms from time to time. Updated terms will be posted here or in the App, and continued use constitutes acceptance.</p>
+
+      <h3>8. Governing Law</h3>
+      <p>These Terms are governed by the laws of the jurisdiction where Curvature Engine International Limited is located. Any dispute should first be resolved through friendly negotiation.</p>
+
+      <h3>9. Contact Us</h3>
+      <p>For questions about these Terms, please contact: <strong>qlyqguoji.service@gmail.com</strong> or <strong>+852 57630643</strong>.</p>
+    </div>
+  </section>
+</div>
+
+<footer>© 2026 Curvature Engine International Limited. All rights reserved.</footer>
+
+<script>
+  document.querySelectorAll('.tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.tab').forEach(function (t) { t.classList.remove('active'); });
+      document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('active'); });
+      tab.classList.add('active');
+      var target = document.getElementById(tab.getAttribute('data-target'));
+      if (target) { target.classList.add('active'); }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>
