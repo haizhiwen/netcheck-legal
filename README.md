@@ -15,17 +15,18 @@
 ## 当前状态
 
 - 页面默认打开**英文隐私政策**，顶部标签可切换中英文隐私政策与用户协议。
-- 联系方式已填入：邮箱 `qlyqguoji.service@gmail.com`，电话 `+852 57630643`。
+- 开发者/公司名称：**Curvature Engine International Limited**（已写入页脚与用户协议）。
+- 联系方式：邮箱 `qlyqguoji.service@gmail.com`，电话 `+852 57630643`。
 - 生效日期：2026 年 12 月 3 日。
 
-如需要，可自行调整页脚 `© 2026 NetCheck` 为开发者/公司名称；修改生效日期时请同步更新所有文件。
+修改生效日期或公司信息时，请同步更新 `index.html` 与四个 Markdown 文件。
 
 ## 部署到 GitHub Pages（推荐）
 
 1. 在 GitHub 新建一个仓库，例如 `netcheck-legal`（可为私有仓库，Pages 需 Public）。
 2. 将本目录所有文件上传到仓库根目录。
 3. 进入仓库 **Settings → Pages**，Source 选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，保存。
-4. 等待部署完成，得到地址格式：`https://<用户名>.github.io/netcheck-legal/`。
+4. 等待部署完成，地址为：`https://haizhiwen.github.io/netcheck-legal/`。
 5. 将该地址填入 App Store Connect → App 信息 → **隐私政策 URL**。
 
 其他静态托管服务（Vercel、Cloudflare Pages、Netlify 等）同样可直接托管本目录，无需构建步骤。
