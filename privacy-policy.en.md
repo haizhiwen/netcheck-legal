@@ -8,6 +8,21 @@ NetCheck (the "App") is a client-side network diagnostics utility. We take your 
 
 > **Our commitment**: no account, no backend server, no collection of personal information, no tracking, no advertising. All diagnostic data stays on your device.
 
+## Our Privacy Commitments
+
+NetCheck is designed to work without collecting your personal data. We commit to the following:
+
+- **No account, no identity**: no sign-up, no login, and no name, email address, or phone number requested;
+- **No developer backend, no upload**: diagnostics run entirely on your device; we do not operate a server that receives your results, history, or reports;
+- **No user data stored off-device**: the consent flag, settings, and up to 100 recent results are kept in on-device preferences; a report is written to the app's Documents directory only when you explicitly save it;
+- **No third-party SDKs**: the app uses public Apple frameworks only, with no analytics, advertising, attribution, or crash-reporting SDKs, and no CocoaPods, Swift Package, or binary SDK dependencies. The only external endpoint is the speed-test endpoint you use (Cloudflare by default);
+- **No tracking, no advertising**: no cross-app or cross-site tracking, no advertising identifier access, and no data sold or shared with data brokers;
+- **No sensitive permissions**: no location, contacts, photos, camera, microphone, Bluetooth, local-network discovery, or advertising identifier access;
+- **User-initiated network activity only**: ping, DNS, and port checks contact only the host you enter; port checks are limited to four fixed diagnostic ports (53, 80, 443, 5223). There is no scanning and no background traffic;
+- **You stay in control**: you can clear history at any time, or delete the app to remove all local data and reset your consent choice.
+
+**App Store privacy summary**: Data Not Collected; Tracking: No. `PrivacyInfo.xcprivacy` declares no tracking, no tracking domains, no collected data types, and UserDefaults access for app functionality (CA92.1).
+
 ## 1. Information We Collect
 
 The App does not collect any personal identity or device identifier information. Specifically:

@@ -46,6 +46,10 @@ We may revise these Terms from time to time. Updated terms will be posted here o
 
 These Terms are governed by the laws of the jurisdiction where Curvature Engine International Limited is located. Any dispute should first be resolved through friendly negotiation.
 
-## 9. Contact Us
+## 9. Data & Privacy
+
+The App does not collect, upload, store on a server, sell, or share your personal data. It contains no third-party SDKs, analytics, or advertising. Settings, the consent choice, and recent results are kept on your device only. Handling of these items is governed by the Privacy Policy, which forms part of these Terms.
+
+## 10. Contact Us
 
 For questions about these Terms, please contact: **qlyqguoji.service@gmail.com** or **+852 57630643**.

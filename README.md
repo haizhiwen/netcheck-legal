@@ -18,6 +18,7 @@
 - 开发者/公司名称：**Curvature Engine International Limited**（已写入页脚与用户协议）。
 - 联系方式：邮箱 `qlyqguoji.service@gmail.com`，电话 `+852 57630643`。
 - 生效日期：2026 年 12 月 3 日。
+- 隐私政策已包含 **Our Privacy Commitments** 章节（不接入三方 SDK、不在服务端存储用户数据、不追踪、无敏感权限等），用户协议已包含独立的「数据与隐私 / Data & Privacy」条款。此处为唯一权威版本，请勿另建重复文档。
 
 修改生效日期或公司信息时，请同步更新 `index.html` 与四个 Markdown 文件。
 
