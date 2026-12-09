@@ -2,7 +2,7 @@
 
 **App**: NetCheck  
 **Effective Date**: December 3, 2026  
-**Last Updated**: December 3, 2026
+**Last Updated**: December 9, 2026
 
 NetCheck (the "App") is a client-side network diagnostics utility. We take your privacy seriously. This policy explains how the App handles information and the choices available to you.
 

@@ -2,7 +2,7 @@
 
 **App**: NetCheck  
 **Effective Date**: December 3, 2026  
-**Last Updated**: December 3, 2026
+**Last Updated**: December 9, 2026
 
 Welcome to NetCheck (the "App"). Please read these Terms carefully before downloading, installing, or using the App. By using the App, you agree to be bound by all terms below.
 
